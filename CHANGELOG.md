@@ -2,7 +2,7 @@
 
 All notable changes to RubyAutoGen will be documented in this file.
 
-The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+The format follows [Keep a Changelog](https://github.com/surendra83/rubyautogen/en/1.0.0/).
 
 ---
 

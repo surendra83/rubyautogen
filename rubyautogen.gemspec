@@ -14,7 +14,7 @@ Gem::Specification.new do |spec|
     It enables building LLM-powered applications using multiple AI agents
     that can collaborate, use tools, remember context, and solve complex tasks.
   DESC
-  spec.homepage      = "https://github.com/yourusername/rubyautogen"
+  spec.homepage      = "https://github.com/surendra83/rubyautogen"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 3.0.0"
 

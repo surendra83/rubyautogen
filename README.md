@@ -1,4 +1,7 @@
-# RubyAutoGen 🤖
+
+![AutoGen](docs/ruby_autogen.png)
+
+# RubyAutoGen
 
 A **multi-agent AI framework for Ruby**, inspired by [Microsoft AutoGen](https://github.com/microsoft/autogen).
 
