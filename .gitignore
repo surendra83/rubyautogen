@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.pem
+
+# Bundler
+/.bundle/
+/vendor/bundle
+Gemfile.lock
+
+# RubyGems
+*.gem
+/pkg/
+
+# RSpec
+/.rspec_status
+/coverage/
+
+# IDE / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Temp files
+tmp/
